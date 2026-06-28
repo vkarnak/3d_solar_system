@@ -1,0 +1,14 @@
+﻿  main.cpp
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(178,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(182,25): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(209,36): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(233,21): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(252,34): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(322,31): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(322,45): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(324,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(325,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(326,13): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(326,27): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\Assign2_st79909_project\main.cpp(399,23): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  Assign2_st79909_project.vcxproj -> C:\TSI\4th course\Computer Graphics\Assign2_st79909_solution\x64\Debug\Assign2_st79909_project.exe
